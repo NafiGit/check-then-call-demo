@@ -22,3 +22,15 @@ python3 test_demo.py
 ## Sources
 
 - Python `threading` docs: https://docs.python.org/3/library/threading.html
+
+
+## Run output
+
+```text
+unsafe limit=1 calls=2 remaining=-1
+safe   limit=1 calls=1 remaining=0
+```
+
+![Demo output](screenshot.png)
+
+Article: https://blogllm.com/p/the-check-then-call-trap-in-ai-development
